@@ -126,7 +126,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
     * As a logged-in user, I want to be able to message potential buyers or potential sellers to inquire about a service.
     * As a logged-in user, I want to be able to view my chat history so I have a record of my messages.
     * As a logged-in user, I want to be able to see when I have received a message so I can be up to date with my communications.
-    * As a logged-in user, I want to be able to delete conversations I no longer need so that I can only see the relevant conversations.
+    * As a logged-in user, I want to be able to delete conversations I no longer need so that I only see the relevant conversations.
 5. **Review**
     * As a seller, I want to be able to see how others responded to my service.
     * As a buyer, I want to be able to post reviews of the services I have used so that I can provide feedback to the seller.
