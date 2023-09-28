@@ -74,6 +74,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given I am on the My Services page then I should be able to view the services I have created.
 
     * As a logged-in user, I want to be able to make changes to my service offering so that my offered services are up to date.
+
       Acceptance Criteria:
         * Given I am a logged-in user on the My Services page and I have created at least one service then I should see a ‘pen’ icon on every service I have created.
         * Given I am on the My Services page when I click the pen icon a dialog box should open titled ‘Service’.
@@ -82,6 +83,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given I have edited a service when I view that same service then the edits I made should be reflected in that service.
 
     * As a logged-in user, I want to be able to delete my listing so that if I decide to stop offering services I don't have to worry about people trying to contact me.
+
       Acceptance Criteria:
         * Given I am a logged-in user on the My Services page and I have created at least one service then I should see a ‘bin’ icon on every service I have created.
         * Given I am on the My Services page when I click the bin icon a confirmation prompt should open titled ‘Delete Service'.
@@ -92,6 +94,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
 
 3. **Account Management**
     * As a new user I want to be able to create an account to ensure that my content and interactions are kept private.
+
       Acceptance Criteria:
         * Given I am a new user when I navigate to the website I should land on a login page.
         * Given I am on the login page then I should see a create account button.
@@ -102,6 +105,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given the form fails validation when the submit button is clicked then the account will not be created, an appropriate error message will be displayed and the fields that failed validation will be outlined in red.
 
     * As an existing user I want to be able to log in to my account so that I only see the content relevant to me.
+
       Acceptance Criteria:
         * Given I am an existing user and my account is logged out then when I navigate to the website I should land on the login page.
         * I should see a field for my username and a field for my password as well as a login button.
@@ -109,6 +113,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given I have filled in an invalid username or password when I click login the message “The username or password provided is incorrect.”
 
     * As an existing user I want to be able to view and update my account information.
+
       Acceptance Criteria:
         * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "My Account".
         * Given I have opened the side menu when I click the button titled "My Account" I should be taken to the "My Account" page.
@@ -117,6 +122,7 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given you have changed your First Name, Last Name, Email, or Username when you click update the field will be validated if the validation passes then the change will be saved and a confirmation message will be displayed otherwise an appropriate error message will be displayed.
 
     * As an existing user I want to be able to easily find the services I have created.
+
       Acceptance Criteria:
         * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "My Services".
         * Given I have opened the side menu when I click the button titled "My Services" I should be taken to the "My Services" page.
