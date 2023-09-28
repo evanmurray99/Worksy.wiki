@@ -36,6 +36,9 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
 5. Review
 
     The review feature is important for our application as it gives the users a chance to rate the finished product that they receive. If the review is negative it will give the reviewee insight into what they need to work on and if the review is positive then it will not only encourage them to continue but also encourage others to view their post. The Review feature will contain both a rating and a comment component. The rating will be based on a five-star system in which 5 stars is the best possible rating with 1 star being the worst. The comment feature will be free-form with a character restriction of 255 characters. In a post at a quick glance of the review feature, you will be able to see the average rating along with a breakdown of how many ratings of 1, 2, 3, 4, and 5 stars. In addition, you will see the comments and ratings of all reviews connected to the corresponding post from newest to oldest.
+6. Load balancing
+
+    We will add load balancing to help meet the non-functional requirement of being able to respond to 100 users placing 1,000 requests per minute. This feature is critical for our application to function in a real-world setting as it would need to be able to handle hundreds of users and thousands of requests in order for it to be practical. I believe this as the university has thousands of students and the plan for our application is not to remove alumni so the user base will continue to grow year after year. More users means more requests and if our application is a success then during peak hours it would be expected to exceed 100 users and should be able to handle thousands of requests, especially the chat feature.
 
 ### Technologies
 1. React - framework for user interface
