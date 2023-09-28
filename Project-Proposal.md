@@ -45,16 +45,83 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
 
 ### User Stories
 1. **Search**
-    * As a potential customer,  I want to be able to search for a service by keywords so I can find relevant freelancers.
-    * As a potential customer,  I want to be able to search for a service by categories so I can find relevant freelancers. 
+    * As a potential customer,  I want to be able to search for a service by keyword so I can find relevant freelancers.
+
+      Acceptance Criteria:
+        * Given I am in the role of a logged-in-user the search bar should be visible on the homepage.
+        * Given I am in the role of a logged-in-user when I click on the search bar and begin typing then I should see the characters I type appear in the search bar.
+        * Given the search bar contains text when I press the 'Enter' key or click the 'Search' button then the platform should display relevant results.
+    * As a potential customer,  I want to be able to search for a service by category so I can find relevant freelancers. 
+
+      Acceptance Criteria:
+        * Given I am in the role of a logged-in-user, and I have searched for a service the top 10 category buttons should be visible on the homepage.
+        * Given I have searched for a service, when I click on one of the top 10 categories then the web application will navigate to that category's corresponding page.
+        * Given I have searched for a service, when I open the side menu I should see a button labeled category.
+        * Given I have opened the side menu when I click on the button labeled Categories then it will take me to the Categories page which will default to having the top category selected.
+        * Given I am on the Categories page then the currently selected categories should be highlighted or coloured.
+        * Given I am on the Categories page when I click on a new option in the top menu then the page should update accordingly.
 
 2. **Post**
     * As a logged-in user, I want to be able to create my own service offering to attract potential customers.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user on any page then I should be able to see a ‘+’ icon in the bottom left corner.
+        * Given I am a logged-in user when I click on the '+' icon a dialog box should open titled 'Create new service'.
+        * The dialog box titled 'Create new service' should contain fields for category, price, title, and description.
+        * Of the fields in the 'Create new service' dialog box the category, title, and description fields are required and the price field is optional. 
+        * Given the 'Create new service' dialog box is open when all required fields have been filled in then the submit button should become enabled.
+        * Given the 'Create new service' dialog box is open and all required fields have been filled in when I click the submit button then I should see a confirmation message stating that the post was successfully created.
+        * Given I am on the My Services page then I should be able to view the services I have created.
+
     * As a logged-in user, I want to be able to make changes to my service offering so that my offered services are up to date.
+      Acceptance Criteria:
+        * Given I am a logged-in user on the My Services page and I have created at least one service then I should see a ‘pen’ icon on every service I have created.
+        * Given I am on the My Services page when I click the pen icon a dialog box should open titled ‘Service’.
+        * The 'Service' dialog box should contain the fields: price, title, description, and category and they should all be editable fields that contain their current value.
+        * Given I have an open 'Service' dialog box when I click the save button then I should see a confirmation message stating that the service titled title has been successfully updated.
+        * Given I have edited a service when I view that same service then the edits I made should be reflected in that service.
+
     * As a logged-in user, I want to be able to delete my listing so that if I decide to stop offering services I don't have to worry about people trying to contact me.
+      Acceptance Criteria:
+        * Given I am a logged-in user on the My Services page and I have created at least one service then I should see a ‘bin’ icon on every service I have created.
+        * Given I am on the My Services page when I click the bin icon a confirmation prompt should open titled ‘Delete Service'.
+        * Given I have an open confirmation prompt titled 'Delete Service' when I click the 'OK' button then I should see a message confirming that the service titled title has been deleted.
+        * Given I have confirmed the delete action and received the confirmation message when I view the 'My Services' page then the delete service should no longer be present on the 'My Services' page or anywhere else in the application.
+        * Given I have an open confirmation prompt titled 'Delete Service' when I click the 'Cancel' button or when I click outside of the confirmation prompt then the popup should close and the services should not be deleted.
+        * Given I have canceled the delete action when I view the 'My Services' page then the service that was almost deleted should still be present on the 'My Services' page.
+
 3. **Account Management**
     * As a new user I want to be able to create an account to ensure that my content and interactions are kept private.
+      Acceptance Criteria:
+        * Given I am a new user when I navigate to the website I should land on a login page.
+        * Given I am on the login page then I should see a create account button.
+        * Given I click on the create account button then a form should appear asking for some basic profile information including First Name, Last Name, Email, Username, and Password.
+        * There should be text below the password field stating that passwords must have a length of at least 8 characters and must contain at least one uppercase and a special character.
+        * The form should have validation for the email field confirming that the entered text is in the correct format. There should also be validation that the username is unique. As well as that the Password meets the minimum requirements listed above.
+        * Given the form has been filled out correctly when the submit button is clicked then the account will be created and the user will be logged in.
+        * Given the form fails validation when the submit button is clicked then the account will not be created, an appropriate error message will be displayed and the fields that failed validation will be outlined in red.
+
     * As an existing user I want to be able to log in to my account so that I only see the content relevant to me.
+      Acceptance Criteria:
+        * Given I am an existing user and my account is logged out then when I navigate to the website I should land on the login page.
+        * I should see a field for my username and a field for my password as well as a login button.
+        * Given I have filled in a valid username and password when I click login my account will be logged in a cookie will be set and I will be navigated to the homepage. 
+        * Given I have filled in an invalid username or password when I click login the message “The username or password provided is incorrect.”
+
+    * As an existing user I want to be able to view and update my account information.
+      Acceptance Criteria:
+        * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "My Account".
+        * Given I have opened the side menu when I click the button titled "My Account" I should be taken to the "My Account" page.
+        * On the My Account page I should see my current account information i.e. First Name, Last Name, Email, and Username the password should not be shown.
+        * Each piece of account information will have a label and a text field followed by an update button.
+        * Given you have changed your First Name, Last Name, Email, or Username when you click update the field will be validated if the validation passes then the change will be saved and a confirmation message will be displayed otherwise an appropriate error message will be displayed.
+
+    * As an existing user I want to be able to easily find the services I have created.
+      Acceptance Criteria:
+        * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "My Services".
+        * Given I have opened the side menu when I click the button titled "My Services" I should be taken to the "My Services" page.
+        * On the My Services page I should see all of the services I have created.
+
 4. **In-app messaging**
     * As a logged-in user, I want to be able to message potential buyers or potential sellers to inquire about a service.
     * As a logged-in user, I want to be able to view my chat history so I have a record of my messages.
