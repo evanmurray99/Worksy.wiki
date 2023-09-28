@@ -194,4 +194,3 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
 
       Acceptance Criteria:
         * Given I am logged in on the homepage then at the bottom of each posting the average rating is displayed.
-        * Given I am viewing one of the posts that I am interested in then I should see the reviews along the right side of the screen.
