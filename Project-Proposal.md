@@ -95,6 +95,13 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given I have an open confirmation prompt titled 'Delete Service' when I click the 'Cancel' button or when I click outside of the confirmation prompt then the popup should close and the service should not be deleted.
         * Given I have canceled the delete action when I view the 'My Services' page then the service that was almost deleted should still be present on the 'My Services' page.
 
+    * As an existing user I want to be able to easily find the posts I have created.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "My Services".
+        * Given I have opened the side menu when I click the button titled "My Services" I should be taken to the "My Services" page.
+        * On the My Services page I should see all of the services I have created.
+
 3. **Account Management**
     * As a new user I want to be able to create an account to ensure that my content and interactions are kept private.
 
@@ -123,13 +130,6 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * On the My Account page I should see my current account information i.e. First Name, Last Name, Email, and Username the password should not be shown.
         * Each piece of account information will have a label and a text field followed by an update button.
         * Given you have changed your First Name, Last Name, Email, or Username when you click update the field will be validated if the validation passes then the change will be saved and a confirmation message will be displayed otherwise an appropriate error message will be displayed.
-
-    * As an existing user I want to be able to easily find the services I have created.
-
-      Acceptance Criteria:
-        * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "My Services".
-        * Given I have opened the side menu when I click the button titled "My Services" I should be taken to the "My Services" page.
-        * On the My Services page I should see all of the services I have created.
 
     * As a logged-in user I want to be able to log out when I am finished on the application to ensure my account is secure.
 
