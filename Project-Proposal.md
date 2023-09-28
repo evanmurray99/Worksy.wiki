@@ -88,8 +88,8 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given I am a logged-in user on the My Services page and I have created at least one service then I should see a ‘bin’ icon on every service I have created.
         * Given I am on the My Services page when I click the bin icon a confirmation prompt should open titled ‘Delete Service'.
         * Given I have an open confirmation prompt titled 'Delete Service' when I click the 'OK' button then I should see a message confirming that the service titled title has been deleted.
-        * Given I have confirmed the delete action and received the confirmation message when I view the 'My Services' page then the delete service should no longer be present on the 'My Services' page or anywhere else in the application.
-        * Given I have an open confirmation prompt titled 'Delete Service' when I click the 'Cancel' button or when I click outside of the confirmation prompt then the popup should close and the services should not be deleted.
+        * Given I have confirmed the delete action and received the confirmation message when I view the 'My Services' page then the deleted service should no longer be present on the 'My Services' page or anywhere else in the application.
+        * Given I have an open confirmation prompt titled 'Delete Service' when I click the 'Cancel' button or when I click outside of the confirmation prompt then the popup should close and the service should not be deleted.
         * Given I have canceled the delete action when I view the 'My Services' page then the service that was almost deleted should still be present on the 'My Services' page.
 
 3. **Account Management**
@@ -128,12 +128,67 @@ Entrepreneurs looking for specialized skills to support their ventures can look 
         * Given I have opened the side menu when I click the button titled "My Services" I should be taken to the "My Services" page.
         * On the My Services page I should see all of the services I have created.
 
+    * As a logged-in user I want to be able to log out when I am finished on the application to ensure my account is secure.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user when I open the side menu I should see a button titled "logout".
+        * Given the side menu is open when I click "logout" my session should be destroyed and I should be redirected to the login page.
+
 4. **In-app messaging**
     * As a logged-in user, I want to be able to message potential buyers or potential sellers to inquire about a service.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user on the homepage when I open a post I should see a "Start Chat" button in the bottom left corner.
+        * Given I am viewing a post when I click the "Start Chat" button a chat between me and the post creator is created and I am redirected to the new chat room.
+        * Inside the chat room at the bottom of the screen there will be a text field where you can type messages of at most 255 characters and to the left of the text field is a "send" button. 
+        * Given I am inside a chat room when I click "send" the message will be added to the chat history of this chat appearing directly above the text field.
+        * Given I am inside a chat room when I click the "X" button the chat room will close and I will be sent back to the last page I was on.
+
     * As a logged-in user, I want to be able to view my chat history so I have a record of my messages.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user on the homepage when I open the side menu I should see a button titled "Chat".
+        * Given I have opened the side menu when I click the button titled "Chat" I should be taken to the "Chat" page.
+        * On the Chat page I should see a list of all of my current chats.
+        * Each Chat listing should show the username of the other person in the chat.
+        * Given I am on the Chat page when I click on one of the Chat listings then I will see the last 10 messages sent or received in that chat.
+        * Messages you send will have a colored background and messages you receive will have a gray background.
+  
     * As a logged-in user, I want to be able to see when I have received a message so I can be up to date with my communications.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user on the homepage then I should see a bell icon.
+        * Given I am on the homepage when I receive a new message an exclamation mark will appear near the bell to indicate new messages.
+        * Given I am on the homepage when I click on the bell icon I will be redirected to the chat page.
+        * On the Chat page chats with new messages should have a new tag.
+
     * As a logged-in user, I want to be able to delete conversations I no longer need so that I only see the relevant conversations.
+
+      Acceptance Criteria:
+        * Given I am a logged-in user on the Chat page and I have at least one chat then I should see a ‘bin’ icon on every chat.
+        * Given I am on the Chat page when I click the bin icon a confirmation prompt should open titled ‘Delete Chat'.
+        * Given I have an open confirmation prompt titled 'Delete Chat' when I click the 'OK' button then I should see a message confirming that the Chat has been deleted.
+        * Given I have confirmed the delete action and received the confirmation message when I view the 'Chat' page then the deleted chat should no longer be present on the 'Chat' page.
+        * Given I have an open confirmation prompt titled 'Delete Chat' when I click the 'Cancel' button or when I click outside of the confirmation prompt then the popup should close and the Chat should not be deleted.
+        * Given I have canceled the delete action when I view the 'Chat' page then the Chat that was almost deleted should still be present on the 'Chat' page.
+
 5. **Review**
-    * As a seller, I want to be able to see how others responded to my service.
     * As a buyer, I want to be able to post reviews of the services I have used so that I can provide feedback to the seller.
+
+      Acceptance Criteria:
+        * Given I am viewing one of the posts that I have used then I should see an add review section in the bottom right corner of the screen.
+        * The add review section will contain 5 stars that when clicked will determine the rating followed by the comment text box with a maximum of 255 characters and an "Add Review" button.
+        * Given I click the "Add Review" button then a new review is posted if and only if both the rating and the comment are filled in.
+
+    * As a seller, I want to be able to see how others responded to my service.
+
+      Acceptance Criteria:
+        * Given I am viewing one of the posts that I created then I should see the reviews along the right side of the screen.
+        * At the top of the review section will be the average rating of all the reviews for that post directly below that will be a breakdown of the number of 1, 2, 3, 4, and 5-star ratings following this will be a list of all of the individual reviews. 
+        * Each review will contain a rating out of 5 stars, a comment, and the username of the review creator.
+
     * As a potential buyer, I want to be able to see how others felt about a service before I start using that service.
+
+      Acceptance Criteria:
+        * Given I am logged in on the homepage then at the bottom of each posting the average rating is displayed.
+        * Given I am viewing one of the posts that I am interested in then I should see the reviews along the right side of the screen.
