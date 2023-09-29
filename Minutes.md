@@ -4,6 +4,7 @@
 | ------ | ------ | ------ |
 | Sep 14 | 1:00pm | 1 hour|
 | Sep 19 | 1:00pm | 30 mins|
+| Sep 26 | 12:45pm | 20 mins|
 
 
 
@@ -19,4 +20,16 @@
 
 - Setup Github repo
 - Choose Student Freelancer as final project
-- Confirm architecture 
+- Confirm system architecture 
+
+### Sep 26, 2023
+
+- Discuss database design for storing chat messages
+- Confirm remaining tasks to do for Sprint 1
+
+### Sep 28, 2023
+
+- Assign user stories to group members
+- Update architecture diagram 
+- Pick role for everyone and planning for mockup design
+
