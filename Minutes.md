@@ -5,7 +5,7 @@
 | Sep 14 | 1:00pm | 1 hour|
 | Sep 19 | 1:00pm | 30 mins|
 | Sep 26 | 12:45pm | 20 mins|
-
+| Sep 28 | 11:20pm | 20 mins|
 
 
 ## Meeting notes
