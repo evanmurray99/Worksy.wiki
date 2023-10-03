@@ -33,3 +33,9 @@
 - Update architecture diagram 
 - Pick role for everyone and planning for mockup design
 
+### Sep 30, 2023
+
+- Dicussing possbile CI/CD tools, decide to choose Github Action for CI 
+- Assign Testing plan
+- Assign setup MongoDB, React app 
+
