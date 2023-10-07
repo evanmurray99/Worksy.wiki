@@ -39,3 +39,8 @@
 - Assign Testing plan
 - Assign setup MongoDB, React app 
 
+### Oct 6, 2023
+- Refactoring Server directory 
+- Plan finalizing the mockup design to start work on the frontend components
+- Assign models design for teammembers to complete this week
+
