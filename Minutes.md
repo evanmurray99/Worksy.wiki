@@ -1,12 +1,13 @@
 # Sprint 1
 
-| Date | Time | Duration | 
-| ------ | ------ | ------ |
-| Sep 14 | 1:00pm | 1 hour|
-| Sep 19 | 1:00pm | 30 mins|
-| Sep 26 | 12:45pm | 20 mins|
-| Sep 28 | 11:20pm | 20 mins|
-
+| Date   | Time    | Duration |
+| ------ | ------- | -------- |
+| Sep 14 | 1:00pm  | 1 hour   |
+| Sep 19 | 1:00pm  | 30 mins  |
+| Sep 26 | 12:45pm | 20 mins  |
+| Sep 28 | 11:20pm | 20 mins  |
+| Oct 6  | 12:15pm | 20 mins  |
+| Oct 18 | 6:00pm  | 2 hours  |
 
 ## Meeting notes
 
@@ -20,7 +21,7 @@
 
 - Setup Github repo
 - Choose Student Freelancer as final project
-- Confirm system architecture 
+- Confirm system architecture
 
 ### Sep 26, 2023
 
@@ -30,17 +31,28 @@
 ### Sep 28, 2023
 
 - Assign user stories to group members
-- Update architecture diagram 
+- Update architecture diagram
 - Pick role for everyone and planning for mockup design
 
 ### Sep 30, 2023
 
-- Dicussing possbile CI/CD tools, decide to choose Github Action for CI 
+- Dicussing possbile CI/CD tools, decide to choose Github Action for CI
 - Assign Testing plan
-- Assign setup MongoDB, React app 
+- Assign setup MongoDB, React app
 
 ### Oct 6, 2023
-- Refactoring Server directory 
+
+- Refactoring Server directory
 - Plan finalizing the mockup design to start work on the frontend components
 - Assign models design for teammembers to complete this week
 
+### Oct 10, 2023
+
+- Discussing different components required for frontend
+- Review the CI requirement for dev branch
+
+### Oct 18, 2023
+
+- Establishing a connection between the frontend and backend
+- Reviewing sequence diagrams
+- Assigning tasks for the remaining work in Sprint 2
