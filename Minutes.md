@@ -55,4 +55,9 @@
 
 - Establishing a connection between the frontend and backend
 - Reviewing sequence diagrams
+
+### Nov 9, 2023
+
+- Update individual progress on Sprint 3
+- Discuss Chat implementation 
 - Assigning tasks for the remaining work in Sprint 2
