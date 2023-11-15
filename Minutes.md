@@ -8,6 +8,8 @@
 | Sep 28 | 11:20pm | 20 mins  |
 | Oct 6  | 12:15pm | 20 mins  |
 | Oct 18 | 6:00pm  | 2 hours  |
+| Nov 9  | 5:00pm  | 30 mins  |
+| Nov 12 | 10:00pm | 30 mins  |
 
 ## Meeting notes
 
@@ -61,3 +63,8 @@
 - Update individual progress on Sprint 3
 - Discuss Chat implementation 
 - Assigning tasks for the remaining work in Sprint 2
+
+### Nov 12, 2023
+
+- Update CD pipeline progress
+- Update Chat implementation 
