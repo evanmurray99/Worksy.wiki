@@ -68,3 +68,12 @@
 
 - Update CD pipeline progress
 - Update Chat implementation 
+
+### Nov 20, 2023
+
+- Fixing Review
+
+### Nov 27, 2023
+
+- Plan for cleaning Frontend code
+
