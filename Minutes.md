@@ -77,3 +77,5 @@
 
 - Plan for cleaning Frontend code
 
+### Dec 4, 2023 
+- Plan for group presentation: demo and slides
