@@ -17,13 +17,13 @@
 
 ## Meeting notes
 
-### September 14, 2023
+### Sep 14, 2023
 
 - Introduce yourself to the group
 - Discuss about technology backgrounds.
 - Brainstorm multiple project ideas.
 
-### September 19, 2023
+### Sep 19, 2023
 
 - Setup Github repo
 - Choose Student Freelancer as final project
