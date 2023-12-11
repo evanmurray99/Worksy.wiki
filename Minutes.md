@@ -10,6 +10,10 @@
 | Oct 18 | 6:00pm  | 2 hours  |
 | Nov 9  | 5:00pm  | 30 mins  |
 | Nov 12 | 10:00pm | 30 mins  |
+| Nov 20 | 1:00pm  | 30 mins  |
+| Nov 27 | 1:30pm  | 2 hour   |
+| Dec 4  | 1:30pm  | 1.5 hour |
+| Nov 7  | 1:00pm  |          |
 
 ## Meeting notes
 
@@ -71,11 +75,17 @@
 
 ### Nov 20, 2023
 
-- Fixing Review
+- Fixing Review feature 
 
 ### Nov 27, 2023
 
 - Plan for cleaning Frontend code
+- Code pairing
 
 ### Dec 4, 2023 
 - Plan for group presentation: demo and slides
+- Fixing existing bugs
+- Closing finished issues
+
+### Dec 11, 2023
+- Assign revision for Project deliverable 
